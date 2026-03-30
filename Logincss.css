@@ -1,0 +1,103 @@
+body {
+  background-color: #FDFBFA;
+  font-family: 'Segoe UI', Arial, sans-serif; 
+  margin: 0;
+}
+
+.login-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.login-box {
+  background-color: #FFFFFF;
+  padding: 40px 60px;
+  width: 100%;
+  max-width: 450px; 
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+
+.login-box h2 {
+  margin: 0 0 10px;
+  font-size: 26px;
+  color: #2D2D2D;
+}
+
+.login-box p {
+  color: #888;
+  margin-bottom: 35px;
+  font-size: 15px;
+}
+
+.input-group {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #666;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #EAEAEA;
+  border-radius: 6px;
+  background-color: #FAFAFA;
+  font-size: 16px;
+  transition: all 0.2s ease; 
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #C08060;
+  background-color: #FFF;
+  box-shadow: 0 0 0 4px 
+}
+
+.login-button {
+  width: 100%;
+  padding: 16px;
+  background-color: #C08060;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background-color 0.3s ease, transform 0.1s active;
+}
+
+.login-button:hover {
+  background-color: #A0684D;
+}
+
+.login-button:active {
+  transform: scale(0.98); 
+}
+
+.forgot-password {
+  display: inline-block;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #A0A0A0;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.forgot-password:hover {
+  color: #C08060;
+  text-decoration: underline;
+}

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AK-PY Coffee Website | AK-PY Coding</title>
+	<link rel="stylesheet" href="AK-PY COFFEEcss.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="nav-logo">
+                <h2 class="logo-text">☕ AK-PY Coffee</h2>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="index2.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="home" class="hero">
+        <div class="content">
+            <h1>Start Your Day with Perfect Coffee</h1>
+            <p>Freshly brewed beans delivered to your doorstep.</p>
+            <a href="#menu"><button class="btn">Order Now</button></a>
+        </div>
+    </main>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <h1 id="about">About Us</h1><br>
+	        <p>We serve fresh and delicious coffee made from high quality beans.</p>
+	        <p>Our goal is to give our customers a relaxing place where they can enjoy</p>
+	        <p>their favorite drinks and spend time with friends and family.</p><br>
+    	    <p>This coffee website is created as a sample project using HTML and CSS.</p>
+	        <p>It shows a simple coffee shop page with menu, home, and about section.</p>
+	        <p>Our goal is to practice web design while creating a coffee shop theme website.</p>
+	        <p>Thank you for visiting our page.</p>
+        </div>   
+    </section>
+
+    <section id="menu">
+        <h2>Our Menu</h2>
+        <p>Click on any item to customize your order.</p>
+        <div class="menu-grid">    
+            <div class="menu-item">
+                <input type="checkbox" id="item-hot-coffee" class="item-toggle">
+                <label for="item-hot-coffee" class="item-trigger">
+                    <div class="item-image-container">
+                        <img src="HotCoffee.jpg" alt="Hot Coffee">
+                    </div>
+                    <div class="item-header">
+                        <h3>Hot Coffee</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                </label>
+                
+                <div class="item-details">
+                    <div class="options-group">
+                        <h4>Flavor:</h4>
+                        <div class="radio-options">
+                            <label><input type="radio" name="hot-flavor" value="vanilla" checked> Vanilla</label>
+                            <label><input type="radio" name="hot-flavor" value="caramel"> Caramel</label>
+                            <label><input type="radio" name="hot-flavor" value="mocha"> Mocha</label>
+                            <label><input type="radio" name="hot-flavor" value="original"> Original</label>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h4>Quantity:</h4>
+                        <input type="number" class="qty-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <input type="checkbox" id="item-iced-coffee" class="item-toggle">
+                <label for="item-iced-coffee" class="item-trigger">
+                    <div class="item-image-container">
+                        <img src="IcedCoffee.jpg" alt="Iced Coffee">
+                    </div>
+                    <div class="item-header">
+                        <h3>Iced Coffee</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                </label>
+                <div class="item-details">
+                    <div class="options-group">
+                        <h4>Flavor:</h4>
+                        <div class="radio-options">
+                            <label><input type="radio" name="iced-flavor" value="vanilla"> Vanilla</label>
+                            <label><input type="radio" name="iced-flavor" value="caramel" checked> Caramel</label>
+                            <label><input type="radio" name="iced-flavor" value="hazelnut"> Hazelnut</label>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h4>Quantity:</h4>
+                        <input type="number" class="qty-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <input type="checkbox" id="item-cold-brew" class="item-toggle">
+                <label for="item-cold-brew" class="item-trigger">
+                    <div class="item-image-container">
+                        <img src="ColdBrew.jpg" alt="Cold Brew">
+                    </div>
+                    <div class="item-header">
+                        <h3>Cold Brew</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                </label>
+                <div class="item-details">
+                    <div class="options-group">
+                        <h4>Add-ins:</h4>
+                        <div class="radio-options">
+                            <label><input type="radio" name="cb-addon" value="black" checked> Black (No Milk)</label>
+                            <label><input type="radio" name="cb-addon" value="splash"> Splash of Milk</label>
+                            <label><input type="radio" name="cb-addon" value="sweet-cream"> Sweet Cream</label>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h4>Quantity:</h4>
+                        <input type="number" class="qty-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <input type="checkbox" id="item-frappe" class="item-toggle">
+                <label for="item-frappe" class="item-trigger">
+                    <div class="item-image-container">
+                        <img src="Frappe.jpg" alt="Frappe">
+                    </div>
+                    <div class="item-header">
+                        <h3>Frappe</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                </label>
+                <div class="item-details">
+                    <div class="options-group">
+                        <h4>Flavor:</h4>
+                        <div class="radio-options">
+                            <label><input type="radio" name="frappe-flavor" value="mocha" checked> Mocha Choc</label>
+                            <label><input type="radio" name="frappe-flavor" value="caramel"> Caramel Crunch</label>
+                            <label><input type="radio" name="frappe-flavor" value="matcha"> Matcha Green Tea</label>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h4>Quantity:</h4>
+                        <input type="number" class="qty-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+             <div class="menu-item">
+                <input type="checkbox" id="item-dessert" class="item-toggle">
+                <label for="item-dessert" class="item-trigger">
+                    <div class="item-image-container">
+                        <img src="Desserts.avif" alt="Desserts">
+                    </div>
+                    <div class="item-header">
+                        <h3>Desserts</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                </label>
+                <div class="item-details">
+                    <div class="options-group">
+                        <h4>Type:</h4>
+                        <div class="radio-options">
+                            <label><input type="radio" name="dessert-type" value="cheesecake" checked> Blueberry Cheesecake</label>
+                            <label><input type="radio" name="dessert-type" value="brownie"> Fudge Brownie</label>
+                            <label><input type="radio" name="dessert-type" value="croissant"> Butter Croissant</label>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h4>Quantity:</h4>
+                        <input type="number" class="qty-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+            <div class="menu-item">
+                <input type="checkbox" id="item-addons" class="item-toggle">
+                <label for="item-addons" class="item-trigger">
+                    <div class="item-image-container">
+                        <img src="Add-Ons.png" alt="CookieSs">
+                    </div>
+                    <div class="item-header">
+                        <h3>Add-Ons</h3>
+                        <span class="expand-icon">+</span>
+                    </div>
+                </label>
+                <div class="item-details">
+                    <div class="options-group">
+                        <h4>Extra:</h4>
+                        <div class="radio-options">
+                            <label><input type="radio" name="addon-type" value="cookie" checked> Choc Chip Cookie</label>
+                            <label><input type="radio" name="addon-type" value="biscotti"> Almond Biscotti</label>
+                        </div>
+                    </div>
+                    <div class="options-group">
+                        <h4>Quantity:</h4>
+                        <input type="number" class="qty-input" value="1" min="1" max="10">
+                    </div>
+                    <button class="add-btn">Add to Order</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="contact">
+        <h2 id="contact">Contact</h2>
+            <p>📍 <a href="https://www.google.com/maps/place/Arellano+University+-+Plaridel+Campus/@14.5914514,121.0219902,17z/data=!3m1!4b1!4m6!3m5!1s0x3397c9cfaa21cdc1:0x461b2618e0536555!8m2!3d14.5914462!4d121.0245651!16s%2Fm%2F0h1bj3f?entry=ttu&g_ep=EgoyMDI2MDMyMy4xIKXMDSoASAFQAw%3D%3D">Blk 10, Brgy. San Isidro, Makati City</a></p>
+            <p>✉ <a href="https://mail.google.com/mail/u/0/?tab=rm&ogbl#inbox">akpycoffeetime@gmail.com</a></p>
+            <p>☎ <a href="tel:09123456789">0912-345-6789</a></p>
+    </div>
+</body>
+</html>
